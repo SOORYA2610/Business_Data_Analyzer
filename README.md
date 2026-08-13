@@ -39,7 +39,10 @@ Business_Data_Analyzer/
 ├── main.py
 ├── data.csv
 ├── requirements.txt
-└── README.md
+├── README.md
+├── revenue_by_product.png
+└── profit_by_region.png 
+```
 
 ## Visualizations
 
