@@ -1,0 +1,15 @@
+Date,Product,Category,Region,Units_Sold,Unit_Price,Cost_Per_Unit
+2026-01-05,Laptop,Electronics,South,4,75000,58000
+2026-01-08,Monitor,Electronics,South,7,18000,12500
+2026-01-12,Keyboard,Accessories,West,15,2500,1500
+2026-01-18,Mouse,Accessories,North,22,1200,650
+2026-01-25,Laptop,Electronics,West,3,75000,58000
+2026-02-03,Monitor,Electronics,North,8,18000,12500
+2026-02-11,Keyboard,Accessories,South,18,2500,1500
+2026-02-19,Mouse,Accessories,West,25,1200,650
+2026-02-27,Laptop,Electronics,North,5,75000,58000
+2026-03-04,Monitor,Electronics,South,6,18000,12500
+2026-03-10,Keyboard,Accessories,North,20,2500,1500
+2026-03-17,Mouse,Accessories,South,28,1200,650
+2026-03-23,Laptop,Electronics,South,6,75000,58000
+2026-03-29,Monitor,Electronics,West,10,18000,12500
